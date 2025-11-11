@@ -12,23 +12,23 @@ class eighteen_prgm implements WindowListener, ActionListener {
     PreparedStatement pst;
 
     eighteen_prgm() {
-        f1 = new JFrame("Eighteen Program");
+        f1 = new JFrame("Eighteen ");
         p1 = new JPanel();
 
-        l1 = new JLabel("Enter class Number:");
+        l1 = new JLabel("classno");
         p1.add(l1);
         t1 = new JTextField(10);
         p1.add(t1);
 
-        l2 = new JLabel("Enter Student Name:");
+        l2 = new JLabel("Name");
         p1.add(l2);
         t2 = new JTextField(10);
         p1.add(t2);
 
-        b1 = new JButton("Submit");
+        b1 = new JButton("Insert");
         p1.add(b1);
 
-        b2 = new JButton("Clear");
+        b2 = new JButton("Close");
         p1.add(b2);
 
         f1.addWindowListener(this);
